@@ -1,7 +1,6 @@
-// Add only video IDs for files you own or are authorized to distribute.
-// Use the HTTPS base URL of your authorized R2 delivery endpoint.
-// File names and all original time ranges are supplied by index.html.
+// Authorized training videos hosted in Back Bay Jiu Jitsu R2.
+// Original filenames and timestamps remain in index.html.
 window.LEG_LOCK_VIDEO_CONFIG = {
-  baseUrl: "",
-  approvedIds: []
+  baseUrl: "https://pub-83b35657f165484fb4d149cb1571e3ed.r2.dev",
+  approvedIds: ["0101","0102","0103","0104","0105","0106","0107","0108","0109","0110","0111","0112","0201","0202","0203","0204","0205","0206","0301","0302","0303","0304","0305","0306","0307","0308","0309","0310","0401","0402","0403","0404","0405","0406","0407","0408","0409","0410","0411","0412","0413","0414","0415","0416","0501","0502","0503","0504","0505","0506","0507","0601","0602","0603","0604","0605","0606","0607","0608","0609","0610","A08","A09","A10","A13","A15","A22","A23"]
 };
